@@ -6,7 +6,6 @@ const PricePranel = () => {
   const sellRef = useRef<HTMLSpanElement>(null);
   const spread : number = 0.50;
 
-  //WebSocket Connection
   useEffect(()=>{
 
     const ws = new WebSocket("ws://localhost:9001");
